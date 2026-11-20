@@ -10,7 +10,7 @@ export const sidebarNav = [
     label: "Stock Summary",
     icon: BarChart3,
     to: "/stock-summary",
-    activepaths: ["/", "stock-summary"],
+    activepaths: ["/", "/stock-summary"],
   },
   {
     label: "Stock Requests",
