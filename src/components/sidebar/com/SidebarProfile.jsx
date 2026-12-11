@@ -1,6 +1,6 @@
 import { UserRound } from "lucide-react"
 
-function SidebarProfile() {
+function SidebarProfile({profile}) {
   return (
     <div className="px-4 py-4 mt-auto border-t border-border" >
       <div className="flex gap-3 items-center">
@@ -8,9 +8,9 @@ function SidebarProfile() {
         <UserRound className="size-4" strokeWidth={1.8}/>
       </div>
       <div className="leading-tight">
-        <div className="truncate text-xs font-medium text-foreground">Adithya Nethmini</div>
-        <div className="truncate mt-0.5 text-[11px] text-muted-foreground">Stock Manager</div>
-        <div className="truncate mt-0.5 text-[10px] text-muted-foreground">Colombo Central warehouse</div>
+        <div className="truncate text-xs font-medium text-foreground">{profile.name}</div>
+        <div className="truncate mt-0.5 text-[11px] text-muted-foreground">{profile.role}</div>
+        <div className="truncate mt-0.5 text-[10px] text-muted-foreground">{profile.detail}</div>
       </div>
       </div>
     </div>

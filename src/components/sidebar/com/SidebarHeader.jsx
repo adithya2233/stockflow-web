@@ -1,6 +1,6 @@
 import { BarChart3 } from "lucide-react";
 
-function SidebarHeader() {
+function SidebarHeader({header}) {
   return (
     <div className="flex items-center gap-3 px-5 h-16 border-b border-border">
       <div className="flex justify-center items-center rounded-lg size-8 bg-[#e85d31] text-white shadow-sm">
@@ -8,8 +8,8 @@ function SidebarHeader() {
       </div>
 
       <div className="leading-tight">
-        <p className="text-sm font-semibold text-foreground">StockFlow</p>
-        <p className="text-[11px] text-muted-foreground">Distribution System</p>
+        <p className="text-sm font-semibold text-foreground">{header.title}</p>
+        <p className="text-[11px] text-muted-foreground">{header.subtitle}</p>
       </div>
     </div>
   );

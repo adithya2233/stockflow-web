@@ -3,9 +3,10 @@ import {
   ClipboardList,
   PackageCheck,
   RotateCcw,
+  Subtitles,
 } from "lucide-react";
 
-export const sidebarNav = [
+export const sidebarNavSM = [
   {
     label: "Stock Summary",
     icon: BarChart3,
@@ -26,3 +27,14 @@ export const sidebarNav = [
     to: "/return-approvals",
   },
 ];
+
+export const sidebarProfileSM = {
+  name: "Adithya Nethmini",
+  role: "Stock Manager",
+  detail: "Colombo Central Warehouse",
+};
+
+export const sidebarHeaderSM = {
+  title: "StockFlow",
+  subtitle: "Distribution System",
+};
