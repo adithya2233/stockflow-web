@@ -3,10 +3,12 @@ import React from 'react'
 import TopNav from '../components/top-nav/TopNav'
 import SideBar from '../components/sidebar/SideBar'
 
-function DefaultLayout({children}) {
+import { sidebarNavSM,sidebarProfileMS,sidebarHeaderSM } from '@/data/sidebar/sidebar_nav_sm'
+
+function SMLayout({children}) {
   return (
     <div className='flex flex-row min-h-screen'>
-        <SideBar/>
+        <SideBar nav={sidebarNavSM} profile={sidebarProfileMS} header={sidebarHeaderSM}/>
       <div className='flex-1 bg-gray-1 00'>
         <TopNav/>
         <div className='p-6'>{children}</div>
@@ -15,4 +17,4 @@ function DefaultLayout({children}) {
   )
 }
 
-export default DefaultLayout
+export default SMLayout

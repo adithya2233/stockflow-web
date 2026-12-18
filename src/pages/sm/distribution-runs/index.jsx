@@ -4,14 +4,16 @@ import { distributionRuns } from "@/data/mock/distribution-runs";
 
 import DistributionRunsTable from "./com/DistributionRunsTable";
 
-import DefaultLayout from "@/layouts/DefaultLayout";
+import SMLayout from "@/layouts/SMLayout";
 
 function DistributionRuns() {
   const closedRunCount = distributionRuns.filter(
     (run) => run.status === "closed",
   ).length;
   const activeRunCount = distributionRuns.length - closedRunCount;
-  return <DefaultLayout><div className="mx-auto w-full max-w-6xl space-y-5">
+  return (
+    <SMLayout>
+      <div className="mx-auto w-full max-w-6xl space-y-5">
         <div>
           <h1 className="text-lg font-semibold">Distribution Runs</h1>
           <p className="mt-1 text-sm text-muted-foreground">
@@ -20,7 +22,9 @@ function DistributionRuns() {
         </div>
 
         <DistributionRunsTable />
-      </div></DefaultLayout>;
+      </div>
+    </SMLayout>
+  );
 }
 
 export default DistributionRuns;

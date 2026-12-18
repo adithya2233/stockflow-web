@@ -1,39 +1,64 @@
-import {
-  Login,
-  Error,
-  StockSummary,
-  StockRequests,
-  ReturnApprovals,
-  DistributionRuns,
-} from "@/pages";
+import * as Pages from "@/pages"
 
 export const routes = [
   {
+    title: "Stock Summary",
     route: "/",
-    page: <StockSummary />,
+    page: <Pages.StockSummary />,
   },
   {
+    title: "Login",
     route: "/login",
-    page: <Login />,
+    page: <Pages.Login />,
   },
   {
+    title: "Sign up",
+    route: "/sing-up",
+    page: <Pages.SingUp />,
+  },
+  {
+    title: "Error",
     route: "*",
-    page: <Error />,
+    page: <Pages.Error />,
   },
   {
+    title: "Stock Summary",
     route: "/stock-summary",
-    page: <StockSummary />,
+    page: <Pages.StockSummary />,
   },
   {
+    title: "Stock Requests",
     route: "/stock-requests",
-    page: <StockRequests />,
+    page: <Pages.StockRequests />,
   },
   {
+    title: "Return Approvals",
     route: "/return-approvals",
-    page: <ReturnApprovals />,
+    page: <Pages.ReturnApprovals />,
   },
   {
+    title: "Distribution Runs",
     route: "/distribution-runs",
-    page: <DistributionRuns />,
+    page: <Pages.DistributionRuns />,
+  },
+  {
+    title: "Stock Requests",
+    route: "/fdo",
+    page: <Pages.FDOStockRequests />,
+  },
+  {
+    title: "Stock Requests",
+    route: "/fdo/stock-requests",
+    page: <Pages.FDOStockRequests />,
+  },
+  {
+    title: "Run History",
+    route: "/fdo/run-history",
+    page: <Pages.FDORunHistory />,
+  },
+  {
+    title: "Distributions",
+    route: "/fdo/distributions",
+    page: <Pages.FDODistributions />,
   },
 ];

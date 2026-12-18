@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-import { useNavigate } from "react-router-dom";
+import { NavLink, useNavigate } from "react-router-dom";
 import { House } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
@@ -15,7 +15,7 @@ import {
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 
-import AuthLayout from "../../layouts/AuthLayout";
+import AuthLayout from "../../../layouts/AuthLayout";
 
 function Login() {
   const [form, setForm] = useState({
@@ -95,6 +95,15 @@ function Login() {
                 Login
               </Button>
             </form>
+            <p className="mt-6 text-center text-sm text-muted-foreground">
+              New to StockFlow?{" "}
+              <NavLink
+                to="/sing-up"
+                className="font-medium text-orange-600 hover:underline"
+              >
+                Sign up
+              </NavLink>
+            </p>
           </CardContent>
         </Card>
       </AuthLayout>
